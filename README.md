@@ -2,7 +2,7 @@
 
 APK downloads for TubeShield (Android phones and Fire TV). Source code is private.
 
-**Latest APK:** https://github.com/ronaldmanganaro/tubeshield-releases/releases/latest/download/TubeShield.apk
+**Latest APK:** https://github.com/ronaldmanganaro/tubeshield-releases/raw/main/TubeShield.apk
 
 ## Install on Fire TV (no phone needed)
 
